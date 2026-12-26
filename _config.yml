@@ -21,7 +21,7 @@ timezone:
 
 title: Waidroc                          # the main title
 
-tagline: ASIR  |  CETI  |  eJPT  |  CTF Player   # it will display as the sub-title
+tagline: 'Cybersecurity · IT & OT · Red & Blue Team'   # it will display as the sub-title
 
 description: >-                        # used by seo meta and the atom feed
   "Let´s learn cybersecurity together!"
@@ -85,7 +85,7 @@ theme_mode:   # [light|dark]
 img_cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /assets/img/favicons/android-chrome-256x256.png
+avatar: /assets/img/favicons/waidroc-avatar.png
 
 # boolean type, the global switch for ToC in posts.
 toc: true
