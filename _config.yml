@@ -21,7 +21,7 @@ timezone:
 
 title: Waidroc                          # the main title
 
-tagline: 'Cybersecurity · IT & OT · Red & Blue Team'   # it will display as the sub-title
+tagline: Cybersecurity   # it will display as the sub-title
 
 description: >-                        # used by seo meta and the atom feed
   "Let´s learn cybersecurity together!"
